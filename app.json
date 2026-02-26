@@ -1,13 +1,8 @@
 {
-  "usingComponents": {"toubu": "/components/toubu/toubu"},
+  "usingComponents": {},
   "pages":[
     "pages/index/index",
-    "pages/dynamic/dynamic",
-    "pages/login3/login3",
-    "pages/we/we",
-    "pages/city/city",
-    "pages/kuaidi/kuaidi",
-    "pages/shu/shu"
+    "pages/dynamic/dynamic"
   ],
   "window": {
     "backgroundTextStyle": "light",
